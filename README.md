@@ -1,4 +1,16 @@
-# Full Stack Doctors Appointment Platform with Next JS, Neon, Tailwind, Vonage, Shadcn UI Tutorial 🔥🔥
-## https://www.youtube.com/watch?v=ID1PRFF1dlw
+# 🩺 Doctor Appointment App
 
-<img width="1470" alt="Screenshot 2025-05-27 at 1 18 06 PM" src="https://github.com/user-attachments/assets/a0d3d443-f5e1-433a-85a7-a76a3866858d" />
+A healthcare application that allows patients to book doctor appointments and consult doctors through secure video calls.
+
+## Features
+- Patient and doctor registration
+- Book, reschedule, and cancel appointments
+- Live video consultation with doctors
+- Doctor schedule management
+- Admin dashboard for system management
+
+## Usage
+Patients can book appointments and join video consultations. Doctors manage schedules and provide online consultations.
+
+## License
+MIT License
